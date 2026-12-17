@@ -53,3 +53,55 @@ body{
 body #home-text{
     text-align: center;
 }
+
+
+.direction{
+    display: flex;
+
+}
+
+.direct{
+    position: absolute;
+    left: 250px;
+    top: 230px;
+    background-color: green;
+    border-radius: 10px;
+    padding: 50px 70px;
+}
+
+.b1{
+    background-color: blue;
+    padding:5px 10px ;
+    border-radius: 8px;
+    color: white;
+
+}
+ .b2{
+    background-color: blue;
+    /* position: absolute;
+    right: 40px;
+    top: 40px; */
+    padding:5px 10px ;
+    border-radius: 8px;
+    color: white;
+} 
+
+button:hover{
+    cursor: pointer;
+    background-color: rgba(98, 0, 255, 0.507);
+}
+
+button{
+    display: block;
+}
+
+.direction{
+    border: 5px solid;
+    border-radius: 5px;
+    border-color: blue;
+    background-image: url(Images/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
