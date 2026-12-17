@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/NewJeremiah/Documents/DEV/Digital-Porfolio",
+  "configFile": null,
+  "mode": "development",
+  "pid": 2440,
+  "startTime": "win32:639320001151539257",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
